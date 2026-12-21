@@ -4,11 +4,13 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        n=len(nums)
-        k=nums[n//2]
-        if nums.count(k)==1:
-            return True
-        return False
+        l=[]
+        for i in range(len(nums)):
+            k=nums[len(nums)//2]
+            if nums.count(k)>1:
+                return False
+
+        return True
 
 
 
