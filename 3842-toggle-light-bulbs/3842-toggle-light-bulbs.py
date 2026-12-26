@@ -6,14 +6,8 @@ class Solution(object):
         """
         l=[]
         for i in range(len(bulbs)):
-            if bulbs.count(bulbs[i])%2!=0:
+            if bulbs.count(bulbs[i])%2!=0 and bulbs[i] not in l:
                 l.append(bulbs[i])
-        k=[]
-        for i in range(len(l)):
-            if l[i] not in k:
-                k.append(l[i])
-        return sorted(k)
-
-
+        return sorted(l)
 
         
