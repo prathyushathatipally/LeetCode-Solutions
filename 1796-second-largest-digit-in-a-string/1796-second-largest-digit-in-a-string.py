@@ -8,14 +8,13 @@ class Solution(object):
         for i in s:
             if i.isdigit():
                 l.append(i)
-        l1=[]
-        for i in l:
-            if i not in l1:
-                l1.append(i)
-        s=sorted(l1)
-        k=list(map(int,s))
-        if len(k)<2:
+        k=[]
+        for i in range(len(l)):
+            if l[i] not in k:
+                k.append(l[i])
+        m=sorted(k,reverse=True)
+        if len(k)==1 or len(k)==0:
             return -1
-        return k[-2]
+        return int(m[1])        
 
         
